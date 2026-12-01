@@ -1,0 +1,20 @@
+{
+  "author": "iabhi4",
+  "exclude_repos": [
+    "sanjyot242/SecondServing",
+    "tusharg0101/bull_rider",
+    "edwinperaza99/CPSC-449-Project1",
+    "firstcontributions/first-contributions",
+    "jmprathab/MyHome-Web"
+  ],
+  "hide_closed_unmerged": true,
+  "orgs": {
+    "BerriAI/litellm": { "name": "LiteLLM", "blurb": "Open-source gateway that gives 100+ LLM providers one OpenAI-style API." },
+    "apache/arrow": { "name": "Apache Arrow", "blurb": "Columnar in-memory data format and compute library behind much of the Python data stack." },
+    "pandas-dev/pandas": { "name": "pandas", "blurb": "The standard Python library for working with tabular data." },
+    "mindsdb/mindsdb": { "name": "MindsDB", "blurb": "Platform for connecting AI models to databases and applications." },
+    "InsForge/InsForge": { "name": "InsForge", "blurb": "Backend platform built for AI coding agents." },
+    "The-AI-Alliance/gofannon": { "name": "Gofannon", "blurb": "AI Alliance library of reusable tools for AI agents." }
+  },
+  "order": ["BerriAI/litellm", "apache/arrow", "pandas-dev/pandas", "mindsdb/mindsdb", "InsForge/InsForge", "The-AI-Alliance/gofannon"]
+}

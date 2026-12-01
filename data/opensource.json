@@ -1,0 +1,286 @@
+{
+ "generated_at": "2026-12-01T04:55:03+00:00",
+ "source": "github-api",
+ "prs": [
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14093,
+   "title": "helm(chart): add optional PodDisruptionBudget for litellm proxy",
+   "opened": "2025-08-30",
+   "state": "merged",
+   "url": "https://github.com/BerriAI/litellm/pull/14093"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14118,
+   "title": "bug(auth): support for ES256/ES384/ES512 and EdDSA JWT verification",
+   "opened": "2025-08-31",
+   "state": "merged",
+   "url": "https://github.com/BerriAI/litellm/pull/14118"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14388,
+   "title": "Clarify how to update the max_tokens default runtime value",
+   "opened": "2025-09-10",
+   "state": "closed",
+   "url": "https://github.com/BerriAI/litellm/pull/14388"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14418,
+   "title": "fix: avoid deepcopy crash with non-pickleables in Gemini/Vertex",
+   "opened": "2025-09-10",
+   "state": "merged",
+   "url": "https://github.com/BerriAI/litellm/pull/14418"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14427,
+   "title": "Added a demo to showcase request headers exchange between LiteLLM and Open WebUI",
+   "opened": "2025-09-11",
+   "state": "closed",
+   "url": "https://github.com/BerriAI/litellm/pull/14427"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14514,
+   "title": "feat(proxy): Assign default budget to auto-generated JWT teams",
+   "opened": "2025-09-12",
+   "state": "merged",
+   "url": "https://github.com/BerriAI/litellm/pull/14514"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14558,
+   "title": "fix(proxy): Correctly parse multi-part MCP server aliases from URL paths",
+   "opened": "2025-09-14",
+   "state": "merged",
+   "url": "https://github.com/BerriAI/litellm/pull/14558"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "number": 14767,
+   "title": "Vertex AI Live API support",
+   "opened": "2025-09-21",
+   "state": "closed",
+   "url": "https://github.com/BerriAI/litellm/pull/14767"
+  },
+  {
+   "repo": "InsForge/InsForge",
+   "number": 425,
+   "title": "fix: hide delete button when table is 'users'",
+   "opened": "2025-10-14",
+   "state": "merged",
+   "url": "https://github.com/InsForge/InsForge/pull/425"
+  },
+  {
+   "repo": "InsForge/InsForge",
+   "number": 477,
+   "title": "feat: add typed cloud postMessage events and env config for cloud origin",
+   "opened": "2025-10-18",
+   "state": "merged",
+   "url": "https://github.com/InsForge/InsForge/pull/477"
+  },
+  {
+   "repo": "InsForge/InsForge",
+   "number": 478,
+   "title": "refactor: replace .length > 0 and === 0 with truthy/falsy checks",
+   "opened": "2025-10-18",
+   "state": "merged",
+   "url": "https://github.com/InsForge/InsForge/pull/478"
+  },
+  {
+   "repo": "InsForge/InsForge",
+   "number": 486,
+   "title": "fix(docs): correct image paths in i18n READMEs",
+   "opened": "2025-10-19",
+   "state": "merged",
+   "url": "https://github.com/InsForge/InsForge/pull/486"
+  },
+  {
+   "repo": "NVIDIA/TensorRT",
+   "number": 4722,
+   "title": "#4486 - Update parsers/onnx submodule for DLA Ceil/Round fix",
+   "opened": "2026-03-16",
+   "url": "https://github.com/NVIDIA/TensorRT/pull/4722",
+   "state": "open"
+  },
+  {
+   "repo": "The-AI-Alliance/gofannon",
+   "number": 294,
+   "title": "Remove unmatched parentheses from CONTRIBUTING.md",
+   "opened": "2025-04-30",
+   "state": "merged",
+   "url": "https://github.com/The-AI-Alliance/gofannon/pull/294"
+  },
+  {
+   "repo": "apache/arrow",
+   "number": 46590,
+   "title": "GH-46589: [C++] Fix utf8_is_digit to support full Unicode digit range",
+   "opened": "2025-05-26",
+   "state": "merged",
+   "url": "https://github.com/apache/arrow/pull/46590"
+  },
+  {
+   "repo": "apache/arrow",
+   "number": 46815,
+   "title": "GH-46683: [C++][Python] Add utf8_zero_fill compute function for sign-aware zero padding",
+   "opened": "2025-06-15",
+   "state": "merged",
+   "url": "https://github.com/apache/arrow/pull/46815"
+  },
+  {
+   "repo": "mindsdb/mindsdb",
+   "number": 11212,
+   "title": "feat(ml): add SklearnHandler for simple classification and regression",
+   "opened": "2025-06-29",
+   "state": "closed",
+   "url": "https://github.com/mindsdb/mindsdb/pull/11212"
+  },
+  {
+   "repo": "mindsdb/mindshub",
+   "number": 11212,
+   "title": "feat(ml): add SklearnHandler for simple classification and regression",
+   "opened": "2025-06-29",
+   "url": "https://github.com/mindsdb/mindshub/pull/11212",
+   "state": "closed"
+  },
+  {
+   "repo": "odoo/odoo",
+   "number": 240156,
+   "title": "[FIX] stock_account: prevent recursion in zero-cost FIFO valuation",
+   "opened": "2025-12-16",
+   "url": "https://github.com/odoo/odoo/pull/240156",
+   "state": "closed"
+  },
+  {
+   "repo": "onnx/onnx-tensorrt",
+   "number": 1050,
+   "title": "#4486 - Reconstruct Ceil and Round ops for DLA compatibility",
+   "opened": "2026-03-16",
+   "url": "https://github.com/onnx/onnx-tensorrt/pull/1050",
+   "state": "open"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61451,
+   "title": "BUG: Fix DataFrame constructor misclassification of array-like with 'name' attribute",
+   "opened": "2025-05-17",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61451"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61454,
+   "title": "BUG: Raise TypeError when joining with non-DataFrame using 'on='",
+   "opened": "2025-05-18",
+   "state": "closed",
+   "url": "https://github.com/pandas-dev/pandas/pull/61454"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61489,
+   "title": "BUG: Raise on coercion of ambiguous datetime strings to datetime64",
+   "opened": "2025-05-24",
+   "state": "closed",
+   "url": "https://github.com/pandas-dev/pandas/pull/61489"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61517,
+   "title": "BUG: Fix sorting by column named None in DataFrame.sort_values",
+   "opened": "2025-05-30",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61517"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61524,
+   "title": "BUG: Fix pivot_table margins to include NaN groups when dropna=False",
+   "opened": "2025-05-31",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61524"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61525,
+   "title": "BUG: Fix assert_frame_equal dtype handling when check_dtype=False",
+   "opened": "2025-05-31",
+   "state": "closed",
+   "url": "https://github.com/pandas-dev/pandas/pull/61525"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61533,
+   "title": "BUG: Fix Series.str.zfill for ArrowDtype string arrays",
+   "opened": "2025-06-01",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61533"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61577,
+   "title": "TST: Remove match= in test_setitem_invalid to avoid PytestWarning",
+   "opened": "2025-06-05",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61577"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61578,
+   "title": "DOC: Validate versions.json before building docs",
+   "opened": "2025-06-05",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61578"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61603,
+   "title": "REF: Replace os.path with pathlib.Path in pandas_web.py",
+   "opened": "2025-06-07",
+   "url": "https://github.com/pandas-dev/pandas/pull/61603",
+   "state": "closed"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61604,
+   "title": "WEB: Replace os.path with pathlib.Path in pandas_web.py",
+   "opened": "2025-06-07",
+   "state": "merged",
+   "url": "https://github.com/pandas-dev/pandas/pull/61604"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61717,
+   "title": "BUG: Raise OutOfBoundsDatetime in DataFrame.replace when value exceeds datetime64[ns] bounds",
+   "opened": "2025-06-27",
+   "state": "closed",
+   "url": "https://github.com/pandas-dev/pandas/pull/61717"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61742,
+   "title": "BUG: fillna with DataFrame input should preserve dtype when possible",
+   "opened": "2025-06-29",
+   "state": "closed",
+   "url": "https://github.com/pandas-dev/pandas/pull/61742"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 65199,
+   "title": "PERF: pass how=left to _factorize_keys in _left_join_on_index (#65160)",
+   "opened": "2026-04-13",
+   "url": "https://github.com/pandas-dev/pandas/pull/65199",
+   "state": "merged"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 65200,
+   "title": "BUG: Harden lxml XMLParser to disable XXE entity resolution (#64979)",
+   "opened": "2026-04-13",
+   "url": "https://github.com/pandas-dev/pandas/pull/65200",
+   "state": "closed"
+  }
+ ]
+}

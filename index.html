@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhinav Singh, Applied AI Engineer</title>
+  <meta name="description" content="Abhinav Singh builds LLM agents for Hilton Grand Vacations members. Applied AI engineer in Orlando.">
+  <meta property="og:title" content="Abhinav Singh, Applied AI Engineer">
+  <meta property="og:description" content="I build the agents Hilton Grand Vacations members chat with when they check a resort or plan a trip.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iabhi4.github.io/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="mark" href="/" aria-label="Abhinav Singh, home">AS</a>
+    <nav aria-label="Primary">
+      <a href="#story">About</a>
+      <a href="#builds">Side builds</a>
+      <a href="/opensource/">Open source</a>
+      <a href="/resume.pdf">Resume</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-text">
+        <h1 id="hero-name">Abhinav Singh</h1>
+        <p class="lede">I'm an applied AI engineer in Orlando. I build the agents Hilton Grand Vacations members chat with when they want to check a resort or plan a trip.</p>
+        <p class="lede-sub">The panel next to this is a replay of that work. Watch it run, then click around the trip it builds.</p>
+        <p class="hero-links">
+          <a class="btn" href="/resume.pdf">Download resume</a>
+          <a class="btn btn-quiet" href="mailto:abhinav.csgrad@gmail.com">Email me</a>
+        </p>
+      </div>
+
+      <figure class="demo" id="demo" aria-labelledby="demo-cap">
+        <div class="demo-bar">
+          <p id="demo-cap" class="demo-title">Travel assistant <span>(illustrative replay)</span></p>
+          <div class="demo-controls">
+            <div class="scene-tabs" role="group" aria-label="Choose a scene">
+              <button type="button" data-scene="availability" aria-pressed="true">Check a resort</button>
+              <button type="button" data-scene="plan" aria-pressed="false">Plan a trip</button>
+            </div>
+            <button type="button" class="demo-replay" aria-label="Replay from the start">Replay</button>
+          </div>
+        </div>
+
+        <div class="demo-stage">
+          <div class="demo-chat">
+            <div class="demo-log" role="log" aria-live="polite">
+              <div class="msg msg-user">Is the Grand Islander open March 9 to 13 for the two of us?</div>
+              <div class="msg msg-bot">It's open. There's an ocean-view one bedroom for March 9 to 13.</div>
+            </div>
+          </div>
+
+          <div class="demo-canvas" aria-hidden="true" aria-label="Saved itinerary">
+            <div class="canvas-head">
+              <div>
+                <p class="canvas-title">Oahu, March 9 to 13</p>
+                <p class="canvas-sub">2 adults, Grand Islander, 13 stops</p>
+              </div>
+              <button type="button" class="canvas-back">Back to chat</button>
+            </div>
+            <div class="canvas-body">
+              <div class="canvas-list">
+                <div class="day-tabs" role="group" aria-label="Pick a day"></div>
+                <ol class="stops"></ol>
+              </div>
+              <div class="canvas-map">
+                <svg class="map-svg" viewBox="0 0 300 240" role="img" aria-label="Map of Oahu with the day's route and drive times">
+                  <g class="land">
+                    <path class="island" d="M26 112 C30 84 58 58 84 48 C104 36 128 26 150 30 C170 32 186 34 196 46 C208 62 222 86 236 112 C248 132 262 150 272 172 C280 190 276 210 262 216 C246 222 230 214 214 206 C196 198 176 192 156 190 C132 188 104 192 80 190 C62 188 48 182 40 166 C32 150 24 132 26 112 Z"/>
+                  </g>
+                  <text class="map-label map-oahu" x="16" y="22">Oahu</text>
+                  <g class="route"></g>
+                  <g class="pins"></g>
+                </svg>
+                <p class="map-note">Drive times are typical, not live.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="demo-note">A scripted replay of how the assistant works. It recalls what it knows about the member, runs tool calls in parallel, verifies what it saved, and hands back a trip you can explore. Places and times are illustrative.</figcaption>
+      </figure>
+    </section>
+
+    <section id="story" class="story" aria-labelledby="story-h">
+      <div class="story-intro">
+        <h2 id="story-h">How I got here</h2>
+        <p>Four cities so far. Each job taught me something I still use.</p>
+      </div>
+
+      <ol class="route">
+        <li class="stop">
+          <div class="place">
+            <span class="city">Chandigarh</span>
+            <span class="years">2021 to 2023</span>
+          </div>
+          <div class="chapter">
+            <p>I started my career at AlertEnterprise, writing backend code for software that airports use to decide who can walk through which door. A bug there leaves a real person stuck at a gate. That job taught me to care about retries, audit logs, and tests before anyone asked.</p>
+            <p class="proud">The work I'm proudest of from those years is the single sign-on layer. Airport staff sign in with the Okta or Entra ID accounts they already have, and their access is set up the first time they log in.</p>
+          </div>
+        </li>
+
+        <li class="stop">
+          <div class="place">
+            <span class="city">Fullerton</span>
+            <span class="years">2023 to 2025</span>
+          </div>
+          <div class="chapter">
+            <p>In 2023 I moved to California for a master's in computer science. I taught a data structures course in C++ to 37 students, and found out that explaining recursion out loud is harder than writing it.</p>
+            <p class="proud">I also started sending pull requests to pandas and Apache Arrow. Every line gets reviewed by people who have maintained that code for years. I learned to send smaller changes with better tests.</p>
+          </div>
+        </li>
+
+        <li class="stop">
+          <div class="place">
+            <span class="city">Chicago</span>
+            <span class="years">2025</span>
+          </div>
+          <div class="chapter">
+            <p>My first applied AI job was at ChiEAC, a nonprofit. Advocates there spent close to an hour preparing each case from scanned documents in several languages.</p>
+            <p class="proud">I built them a copilot that reads the files and answers with citations they can check. Case prep dropped to about five minutes.</p>
+          </div>
+        </li>
+
+        <li class="stop is-now">
+          <div class="place">
+            <span class="city">Orlando</span>
+            <span class="years">2026 to now</span>
+          </div>
+          <div class="chapter">
+            <p>Now I work on the travel assistant at Hilton Grand Vacations, the one in the demo above. Hundreds of thousands of members use it in four languages. Most of my week goes to making the agent fast, deciding what it should remember about a member, and fixing problems quickly when something breaks.</p>
+            <p class="proud">Trip planning used to take close to a minute. It now takes 10 to 15 seconds.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section principles" aria-labelledby="how-h">
+      <h2 id="how-h">How I build agents</h2>
+      <div class="principle">
+        <h3>Exact values come from code</h3>
+        <p>Dates, prices, booking links and IDs come from code. The model picks what to do, and code computes the exact values. That rule fixed the wrong-date and broken-link bugs we used to see in the HGV assistant.</p>
+      </div>
+      <div class="principle">
+        <h3>Fast enough to feel like a chat</h3>
+        <p>People stop trusting a chat that pauses for a minute. I run tool calls in parallel, cache the stable part of the prompt, and have the model return short IDs that code expands, so it writes less.</p>
+      </div>
+      <div class="principle">
+        <h3>Evals before upgrades</h3>
+        <p>When we moved from GPT-4.1 to GPT-6.1, behavior tests and LLM-as-judge evals had to pass before anything shipped. That's how we knew the new model was actually better for members.</p>
+      </div>
+    </section>
+
+    <section id="builds" class="section" aria-labelledby="builds-h">
+      <h2 id="builds-h">Side builds</h2>
+      <p class="section-intro">Smaller things I built to test an idea properly.</p>
+      <ul class="builds">
+        <li>
+          <h3><a href="https://github.com/iabhi4/blackjack-with-agents">Blackjack with agents</a></h3>
+          <p>A terminal blackjack table with three AI players. One gambles on gut feeling, one is cautious, and one counts cards with the Hi-Lo system. The dealer checks every message with a deterministic intent classifier first, so players can't talk it into a free ace.</p>
+          <p class="stack">Python, LangChain, Gemini, Pydantic</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/iabhi4/career-refined">CareerRefined</a></h3>
+          <p>Tailors a resume to a job posting using retrieval over your own profile, renders it to PDF with LaTeX, and keeps track of where you applied.</p>
+          <p class="stack">Next.js, FastAPI, PostgreSQL, Celery, AWS S3</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/iabhi4/Revenue-Insights-App">Revenue Insights</a></h3>
+          <p>Upload a revenue CSV and ask it questions in plain English. It infers the schema, writes read-only SQL, and turns down questions that aren't about your data.</p>
+          <p class="stack">Node.js, OpenAI, SAP UI5</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="oss-h">
+      <h2 id="oss-h">Open source</h2>
+      <p class="section-intro">When a tool I use has a bug, I try to fix it upstream.</p>
+      <ul class="oss-highlights">
+        <li><strong>LiteLLM</strong> JWT verification for EdDSA and ES-family keys, and MCP server routing in the proxy.</li>
+        <li><strong>Apache Arrow</strong> A new <code>utf8_zero_fill</code> compute function in C++ and Python.</li>
+        <li><strong>pandas</strong> Fixes in sorting, pivot tables, and Arrow-backed strings.</li>
+      </ul>
+      <p><a class="text-link" href="/opensource/">See every pull request</a></p>
+    </section>
+
+    <section class="section offwork" aria-labelledby="off-h">
+      <h2 id="off-h">Off the clock</h2>
+      <p>I like knowing how things work all the way down. My laptop runs Linux, I've flashed privacy-focused Android builds onto old phones, and I write small tools that keep my data on my own machine. I'm also practicing public speaking, slowly, because I'd like to explain this work as well as I build it.</p>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Say hello</h2>
+      <p>I'm looking for my next role in applied AI, LLM engineering, or forward-deployed engineering. If your team ships agents to real users, I'd like to talk.</p>
+      <ul class="contact-links">
+        <li><a href="mailto:abhinav.csgrad@gmail.com">abhinav.csgrad@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/iabhi4">LinkedIn</a></li>
+        <li><a href="https://github.com/iabhi4">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built by hand and hosted on GitHub Pages. The demo is scripted and makes no network calls.</p>
+  </footer>
+
+  <script src="/assets/demo.js" defer></script>
+</body>
+</html>
